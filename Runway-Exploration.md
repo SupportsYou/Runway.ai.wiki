@@ -15,7 +15,7 @@ I assumed that it would be easier with a non-human character. But the process wa
 https://github.com/user-attachments/assets/6dd15763-01f7-4d7f-ace2-db0c340daea3
 
 
-After just a few hours of play the process helped me understand how best to advise enterprise customers and API partners.
+After just a few hours of play the process helped me understand how to best advise enterprise customers and API partners.
 
 Exploring the product from a creatives perspective (as I consider myself) I am better able to see what the technical lead on the client end will need to anticipate from their creatives end-users. At the end of the day approaching this task from both a screenwriting and programming perspective has made it clear on how best advise clients in embedding Runway into their workflows 
 
